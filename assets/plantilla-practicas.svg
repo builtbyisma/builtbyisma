@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Markdown to PDF Academic Report Template powered by Pandoc, LuaLaTeX, and GitHub Actions.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="University Lab Report Template: converts Markdown to LaTeX to PDF with custom per-course covers using Pandoc and LuaLaTeX.">
   <defs>
     <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
       <path d="M30 0H0V30" stroke="#49670c" stroke-opacity=".18" fill="none"/>
@@ -12,14 +12,14 @@
     <rect width="600" height="360" fill="url(#grid)"/>
 
     <!-- Top kicker -->
-    <rect x="30" y="28" width="248" height="32" fill="#111018"/>
-    <text x="44" y="49" font-family="DejaVu Sans Mono,monospace" font-size="14" font-weight="700" fill="#d4ff27">03 / OPEN-SOURCE TOOLING</text>
+    <rect x="30" y="28" width="256" height="32" fill="#111018"/>
+    <text x="44" y="49" font-family="DejaVu Sans Mono,monospace" font-size="14" font-weight="700" fill="#d4ff27">03 / OPEN-SOURCE TEMPLATE</text>
 
     <!-- Title -->
-    <text x="32" y="128" font-family="DejaVu Sans,Arial,sans-serif" font-size="56" font-weight="900" letter-spacing="-3" fill="#111018">Markdown</text>
-    <text x="32" y="188" font-family="DejaVu Sans,Arial,sans-serif" font-size="58" font-weight="900" letter-spacing="-3" fill="#111018">to PDF.</text>
-    <text x="34" y="232" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="800" fill="#111018">Write in Markdown.</text>
-    <text x="34" y="260" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="800" fill="#111018">Ship publication-ready PDFs.</text>
+    <text x="32" y="128" font-family="DejaVu Sans,Arial,sans-serif" font-size="56" font-weight="900" letter-spacing="-3" fill="#111018">Lab Report</text>
+    <text x="32" y="188" font-family="DejaVu Sans,Arial,sans-serif" font-size="58" font-weight="900" letter-spacing="-3" fill="#111018">Template.</text>
+    <text x="34" y="232" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="800" fill="#111018">Markdown → LaTeX → PDF.</text>
+    <text x="34" y="260" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="800" fill="#111018">Custom covers per course.</text>
 
     <!-- Document graphic -->
     <g transform="translate(442 184) rotate(8)">

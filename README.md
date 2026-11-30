@@ -60,10 +60,10 @@ A full-stack social platform for motorsport fans to **log watched races, rate an
 <p><code>Vue</code> · <code>Supabase</code> · <code>Product Design</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/builtbyisma/Plantilla-Practicas-GII"><img src="./assets/plantilla-practicas.svg" width="100%" alt="Markdown to PDF Academic Report Template" /></a>
-<h3><a href="https://github.com/builtbyisma/Plantilla-Practicas-GII">Markdown to PDF Report Template</a></h3>
-<p>An open-source documentation pipeline for authoring engineering lab reports in <strong>Markdown</strong> and compiling publication-ready PDFs via Pandoc and LuaLaTeX—complete with automated builds and validation in GitHub Actions.</p>
-<p><code>Markdown</code> · <code>Pandoc</code> · <code>LuaLaTeX</code> · <code>GitHub Actions</code></p>
+<a href="https://github.com/builtbyisma/Plantilla-Practicas-GII"><img src="./assets/plantilla-practicas.svg" width="100%" alt="University Lab Report Template — Markdown to LaTeX to PDF with custom course covers" /></a>
+<h3><a href="https://github.com/builtbyisma/Plantilla-Practicas-GII">University Lab Report Template</a></h3>
+<p>An open-source template for writing Computer Engineering university lab reports in <strong>Markdown</strong> and compiling them through <strong>LaTeX to PDF</strong> via Pandoc and LuaLaTeX—featuring custom per-course cover pages, configurable metadata fields, and automated GitHub Actions checks.</p>
+<p><code>Markdown</code> · <code>LaTeX</code> · <code>Pandoc</code> · <code>LuaLaTeX</code> · <code>GitHub Actions</code></p>
 </td>
 </tr>
 </table>
