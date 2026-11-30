@@ -1,82 +1,110 @@
 <div align="center">
 
-<img src="./assets/isma-header.svg" width="100%" alt="Hola, soy Isma. Software, Linux y motorsport." />
+<img src="./assets/isma-header.svg" width="100%" alt="Hi, I'm Isma — Full-Stack Software Engineer building web products, distributed systems, and open-source tools." />
 
-**Estudiante de Ingeniería Informática · Universidad de Alicante · Ingeniería del Software**
+<br />
 
-[**Mis repositorios**](https://github.com/isfs2-ua?tab=repositories) &nbsp;·&nbsp; [**RaceShelf**](https://raceshelf.com)
+**Software Engineering Student (B.Sc. Computer Engineering · University of Alicante) · Full-Stack Builder · Spain (CET) · Open to Remote & Relocation**
+
+<br />
+
+<a href="https://raceshelf.com"><img src="https://img.shields.io/badge/RaceShelf-Live_Product-ff5836?style=for-the-badge&logo=vercel&logoColor=white" alt="RaceShelf" /></a>&nbsp;
+<a href="https://github.com/builtbyisma?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_Repositories-111018?style=for-the-badge&logo=github&logoColor=d4ff27" alt="GitHub Repositories" /></a>
+<!-- Uncomment and add your links when ready:
+&nbsp;<a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-793dff?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+&nbsp;<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Get_in_Touch-d4ff27?style=for-the-badge&logo=gmail&logoColor=111018" alt="Email" /></a>
+-->
 
 </div>
 
+<br />
+
 <table>
 <tr>
-<td width="61%" valign="top">
-<h3>👋 Un poco sobre mí</h3>
-<p>Me gusta programar, cacharrear con Linux y meterme en proyectos que empiezan con un <em>«esto podría estar bien»</em> y acaban ocupándome bastante más tiempo del previsto.</p>
-<p>Me interesa especialmente el desarrollo de software, pero también el software libre, los servidores propios y entender cómo funcionan las cosas por dentro. Este GitHub es, sobre todo, un sitio donde guardar lo que voy haciendo.</p>
+<td width="60%" valign="top">
+<h3>👋 About Me</h3>
+<p>I'm a <strong>Software Engineering</strong> student who loves turning ideas into shipped, maintainable products—from full-stack web apps to distributed systems and developer tooling.</p>
+<p>I care deeply about <strong>clean architecture, user experience, and understanding systems from the inside out</strong>. Whether I'm building my flagship motorsport platform, self-hosting services on Linux, or automating workflows with CI/CD, I enjoy owning the full lifecycle from concept to production.</p>
 </td>
-<td width="39%" valign="top">
-<h3>✳️ Qué me interesa</h3>
-<p>⌨️ Desarrollo de software<br />🐧 Linux y software libre<br />🗄️ Servidores y self-hosting<br />🎮 Videojuegos y preservación digital<br />🏁 Motorsport</p>
+<td width="40%" valign="top">
+<h3>⚡ Core Focus</h3>
+<p>
+💻 <strong>Full-Stack Engineering</strong> (Vue, TypeScript, Spring Boot)<br />
+🌐 <strong>Distributed Systems &amp; APIs</strong> (Kafka, Docker, REST)<br />
+🐧 <strong>Linux, Self-Hosting &amp; FOSS</strong><br />
+🛠️ <strong>Developer Tooling &amp; Automation</strong><br />
+🏁 <strong>Motorsport &amp; Digital Preservation</strong>
+</p>
 </td>
 </tr>
 </table>
 
-## 🏁 Proyectos destacados
+## 🚀 Featured Work
 
+<a href="https://raceshelf.com"><img src="./assets/raceshelf.svg" width="100%" alt="RaceShelf — The Letterboxd for motorsport" /></a>
 
-<a href="https://raceshelf.com"><img src="./assets/raceshelf.svg" width="100%" alt="RaceShelf, plataforma para registrar y reseñar carreras de motorsport" /></a>
+### [RaceShelf](https://raceshelf.com) · The Letterboxd for Motorsport
 
-### [RaceShelf](https://raceshelf.com) · El Letterboxd del motorsport
-
-Una plataforma para **registrar carreras vistas, puntuarlas, escribir reseñas, crear listas y descubrir otras**. Incluye calendario de eventos y funciones sociales para compartir la afición por disciplinas como F1, MotoGP, WEC y más. Es mi **Trabajo de Fin de Grado**, pero también un proyecto que quiero seguir desarrollando.
+A full-stack social platform for motorsport fans to **log watched races, rate and review Grands Prix, curate custom lists, and track event calendars** across Formula 1, MotoGP, WEC, and more. Built end-to-end as my **B.Sc. Capstone Project** and actively evolving into a full-fledged community product.
 
 `Vue 3` · `TypeScript` · `Supabase` · `PostgreSQL` · `Tailwind CSS`
 
+<br />
+
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://isfs2-ua.github.io/landing-usethisheet/"><img src="./assets/use-this-sheet.svg" width="100%" alt="Use This Sheet: plataforma para compartir apuntes" /></a>
-<h3><a href="https://isfs2-ua.github.io/landing-usethisheet/">Use This Sheet</a></h3>
-<p>Una plataforma para compartir apuntes universitarios y conectar estudiantes. La desarrollamos con Vue y Supabase. <strong>Finalista en la modalidad Start-Up de los Premios Impulso 2025</strong> del Parque Científico de Alicante.</p>
+<a href="https://builtbyisma.github.io/landing-usethisheet/"><img src="./assets/use-this-sheet.svg" width="100%" alt="Use This Sheet — Peer-to-peer university notes platform" /></a>
+<h3><a href="https://builtbyisma.github.io/landing-usethisheet/">Use This Sheet</a></h3>
+<p>A collaborative platform for university students to share study notes and connect across courses. Built with Vue and Supabase. <strong>Start-Up Track Finalist at the Impulso Awards 2025</strong> (Alicante Science Park).</p>
+<p><code>Vue</code> · <code>Supabase</code> · <code>Product Design</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/isfs2-ua/Plantilla-Practicas-GII"><img src="./assets/plantilla-practicas.svg" width="100%" alt="Plantilla para generar memorias de prácticas desde Markdown" /></a>
-<h3><a href="https://github.com/isfs2-ua/Plantilla-Practicas-GII">Plantilla de prácticas</a></h3>
-<p>Una plantilla no oficial para escribir las memorias de Ingeniería Informática de la UA en <strong>Markdown</strong> y generar el PDF con Pandoc y LuaLaTeX. Incluye portadas y comprobaciones con GitHub Actions.</p>
+<a href="https://github.com/builtbyisma/Plantilla-Practicas-GII"><img src="./assets/plantilla-practicas.svg" width="100%" alt="Markdown to PDF Academic Report Template" /></a>
+<h3><a href="https://github.com/builtbyisma/Plantilla-Practicas-GII">Markdown to PDF Report Template</a></h3>
+<p>An open-source documentation pipeline for authoring engineering lab reports in <strong>Markdown</strong> and compiling publication-ready PDFs via Pandoc and LuaLaTeX—complete with automated builds and validation in GitHub Actions.</p>
+<p><code>Markdown</code> · <code>Pandoc</code> · <code>LuaLaTeX</code> · <code>GitHub Actions</code></p>
 </td>
 </tr>
 </table>
 
-## 🛠️ Tecnologías
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=vue,ts,js,html,css,tailwind,python,java,postgres,supabase,docker,git,github,linux,figma&amp;perline=8&amp;theme=dark" alt="Vue, TypeScript, JavaScript, HTML, CSS, Tailwind, Python, Java, PostgreSQL, Supabase, Docker, Git, GitHub, Linux y Figma" />
+<img src="https://skillicons.dev/icons?i=vue,ts,js,html,css,tailwind,python,java,spring,postgres,supabase,kafka,docker,git,github,linux,figma&amp;perline=9&amp;theme=dark" alt="Vue, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Python, Java, Spring Boot, PostgreSQL, Supabase, Kafka, Docker, Git, GitHub, Linux, and Figma" />
 
 </div>
 
-## 📁 Más proyectos
+<br />
 
-También hay por aquí proyectos de clase, prácticas y alguna idea que se quedó a medias. Algunos ejemplos:
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | Vue 3, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3, Figma |
+| **Backend & Data** | Java, Spring Boot, Python, PostgreSQL, MySQL, Supabase, PocketBase, Laravel |
+| **Systems & DevOps** | Linux, Docker, Apache Kafka, REST APIs, Sockets, GitHub Actions, Azure, Git |
 
-| Proyecto | De qué va | Tecnologías |
+## 📁 Selected Engineering Projects
+
+| Project | Highlights | Stack |
 | :--- | :--- | :--- |
-| **EVCharging Network** | Simulación de una red distribuida de cargadores eléctricos. | Python · Kafka · Docker · Sockets · REST |
-| **TomoLog** | Colecciones de manga, reseñas y perfiles. | Vue · PocketBase · Azure |
-| **SportHub** | Tienda online de artículos deportivos. | Java · Spring Boot · MySQL · Vue · Docker |
-| **Unijobs** | Plataforma de empleo para universitarios. | PHP · Laravel |
+| **EVCharging Network** | Fault-tolerant distributed simulation of an electric vehicle charging network with event streaming and real-time socket telemetry. | `Python` · `Kafka` · `Docker` · `Sockets` · `REST` |
+| **SportHub** | Containerized full-stack e-commerce platform for sports equipment with decoupled REST backend and SPA storefront. | `Java` · `Spring Boot` · `MySQL` · `Vue` · `Docker` |
+| **TomoLog** | Cloud-deployed web app for cataloging manga collections, writing reviews, and managing user profiles. | `Vue` · `PocketBase` · `Azure` |
+| **Unijobs** | University job board connecting students and employers with role-based workflows. | `PHP` · `Laravel` |
 
-[**Ver todos los repositorios →**](https://github.com/isfs2-ua?tab=repositories)
+[**Explore all repositories →**](https://github.com/builtbyisma?tab=repositories)
 
-## 🐧 Linux, software libre y más
+## 🐧 Linux, Open Source & Digital Ownership
 
-Uso Linux a diario y disfruto ajustando el escritorio, probando programas y montando servicios por mi cuenta. Me interesan el *self-hosting*, la preservación digital y las herramientas que permiten tener control sobre los propios datos. Siempre que puedo, prefiero utilizar y apoyar **software libre**.
+I daily-drive **Linux**, enjoy fine-tuning my environment, and run my own **self-hosted services**. I'm a strong advocate for **Free and Open-Source Software (FOSS)**, digital preservation, and tools that give users real ownership over their data and workflows.
 
 ---
 
 <div align="center">
 
-<sub>No todo lo que hay aquí está terminado. Algunas ideas solo necesitaban un sitio donde existir.</sub>
+**Open to international roles (remote or relocation), internships, and interesting open-source collaborations.**
+
+<sub>Built by Isma · Alicante, Spain (CET)</sub>
 
 </div>

@@ -1,11 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-label="Plantilla de prácticas: memorias en Markdown a PDF">
-<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#49670c" stroke-opacity=".16" fill="none"/></pattern><clipPath id="cut"><rect width="600" height="380" rx="12"/></clipPath></defs>
-<g clip-path="url(#cut)"><rect width="600" height="380" fill="#d4ff27"/><rect width="600" height="380" fill="url(#grid)"/>
-<text x="33" y="64" font-family="DejaVu Sans Mono,monospace" font-size="16" font-weight="700" fill="#121218">03 / HERRAMIENTA OPEN SOURCE</text>
-<text x="31" y="142" font-family="DejaVu Sans,Arial,sans-serif" font-size="57" font-weight="900" letter-spacing="-3" fill="#111018">Plantilla de</text>
-<text x="31" y="204" font-family="DejaVu Sans,Arial,sans-serif" font-size="62" font-weight="900" letter-spacing="-4" fill="#111018">prácticas.</text>
-<text x="34" y="257" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" fill="#111018">Escribe en Markdown.</text>
-<text x="34" y="291" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" fill="#111018">Genera el PDF.</text>
-<g transform="translate(447 233) rotate(9)"><rect x="0" y="0" width="104" height="114" fill="#f8f5ea" stroke="#111018" stroke-width="6"/><path d="M74 0V31H104" fill="none" stroke="#111018" stroke-width="5"/><path d="M15 58H85M15 77H85M15 95H60" stroke="#111018" stroke-width="6"/></g>
-<rect x="30" y="325" width="307" height="35" fill="#111018"/><text x="46" y="349" font-family="DejaVu Sans Mono,monospace" font-size="17" font-weight="700" fill="#f8f5ea">PANDOC + LUALATEX</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Markdown to PDF Academic Report Template powered by Pandoc, LuaLaTeX, and GitHub Actions.">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" stroke="#49670c" stroke-opacity=".18" fill="none"/>
+    </pattern>
+    <clipPath id="cut">
+      <rect width="600" height="360" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cut)">
+    <rect width="600" height="360" fill="#d4ff27"/>
+    <rect width="600" height="360" fill="url(#grid)"/>
+
+    <!-- Top kicker -->
+    <rect x="30" y="28" width="248" height="32" fill="#111018"/>
+    <text x="44" y="49" font-family="DejaVu Sans Mono,monospace" font-size="14" font-weight="700" fill="#d4ff27">03 / OPEN-SOURCE TOOLING</text>
+
+    <!-- Title -->
+    <text x="32" y="128" font-family="DejaVu Sans,Arial,sans-serif" font-size="56" font-weight="900" letter-spacing="-3" fill="#111018">Markdown</text>
+    <text x="32" y="188" font-family="DejaVu Sans,Arial,sans-serif" font-size="58" font-weight="900" letter-spacing="-3" fill="#111018">to PDF.</text>
+    <text x="34" y="232" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="800" fill="#111018">Write in Markdown.</text>
+    <text x="34" y="260" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="800" fill="#111018">Ship publication-ready PDFs.</text>
+
+    <!-- Document graphic -->
+    <g transform="translate(442 184) rotate(8)">
+      <rect x="8" y="8" width="104" height="118" fill="#111018"/>
+      <rect x="0" y="0" width="104" height="118" fill="#f8f5ea" stroke="#111018" stroke-width="5"/>
+      <path d="M74 0V30H104" fill="none" stroke="#111018" stroke-width="5"/>
+      <rect x="14" y="16" width="44" height="16" fill="#ff5836"/>
+      <path d="M16 54H86M16 74H86M16 94H62" stroke="#111018" stroke-width="6"/>
+    </g>
+
+    <!-- Bottom tech bar -->
+    <rect x="30" y="294" width="386" height="38" fill="#111018"/>
+    <text x="46" y="319" font-family="DejaVu Sans Mono,monospace" font-size="15" font-weight="700" fill="#f8f5ea">PANDOC  ·  LUALATEX  ·  GITHUB ACTIONS</text>
+  </g>
+</svg>
